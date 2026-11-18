@@ -82,7 +82,26 @@ export const technicalSkills = {
   ],
 };
 
-export const leadershipList = [];
+export const leadershipList = [
+  {
+    title: "Debate Competition",
+    description: "Demonstrated financial and psychological insights, enhancing persuasive communication and analytical presentation skills at VIMS.",
+    role: "Winner",
+    badge: "Winner",
+  },
+  {
+    title: "Enthusiastic Performer Award",
+    description: "Recognized for exceptional participation, proactive initiative, and cross-functional team collaboration across events at Gonzaga College.",
+    role: "Award Recipient",
+    badge: "Award",
+  },
+  {
+    title: "Essay Writing Competition",
+    description: "Secured second place showcasing structured writing, research clarity, and analytical documentation skills.",
+    role: "2nd Prize",
+    badge: "Achievement",
+  },
+];
 
 export const internshipsList = [
   {
