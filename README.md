@@ -1,16 +1,75 @@
-# React + Vite
+# Keerthana R — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> Data Analyst | MBA Graduate | TAP Academy Student
 
-Currently, two official plugins are available:
+A personal portfolio website showcasing data analysis projects, technical skills, leadership experience, and professional background.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live site:** `https://YOUR-SITE-URL/` *(update after deployment)*
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+| Layer | Technology |
+|---|---|
+| Framework | React 19 (JSX) |
+| Build tool | Vite |
+| Styling | Tailwind CSS 4 |
+| Animations | Framer Motion + AOS |
+| Contact form | EmailJS |
+| WebGL cursor | React Bits SplashCursor |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## Run Locally
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Start dev server (http://localhost:5173)
+npm run dev
+
+# 3. Production build
+npm run build
+```
+
+---
+
+## Environment Variables
+
+Create a `.env.local` file in the project root (this file is git-ignored):
+
+```env
+VITE_EMAILJS_SERVICE_ID=your_service_id
+VITE_EMAILJS_TEMPLATE_ID=your_template_id
+VITE_EMAILJS_PUBLIC_KEY=your_public_key
+```
+
+If these are not set, the Contact form falls back to opening your default email client via `mailto:`.
+
+---
+
+## Project Structure
+
+```
+portfolio/
+├── public/
+│   ├── Resume.pdf
+│   ├── og-image.png
+│   ├── robots.txt
+│   └── sitemap.xml
+├── src/
+│   ├── assets/          # Images and video
+│   ├── components/      # One file per section
+│   ├── data/
+│   │   └── portfolioData.js   # All personal content lives here
+│   └── index.css
+└── index.html
+```
+
+---
+
+## Credits
+
+Built during the placement training program at [TAP Academy](https://thetapacademy.com/) (full-stack development, AI and augmented reality training).

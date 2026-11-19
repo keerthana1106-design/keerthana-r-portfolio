@@ -62,7 +62,7 @@ export default function About() {
                   <div className="w-12 h-2 bg-black/60 rounded-full mx-auto mb-3 shrink-0" />
                   <img
                     src={stackImage}
-                    alt={personalInfo.name}
+                    alt="Keerthana R — Data Analyst, TAP Academy student"
                     className="w-full h-full rounded-xl object-cover object-top"
                   />
                 </div>
