@@ -4,7 +4,7 @@
 
 A personal portfolio website showcasing data analysis projects, technical skills, leadership experience, and professional background.
 
-**Live site:** `https://YOUR-SITE-URL/` *(update after deployment)*
+**Live site:** `https://portfolio-nine-weld-29.vercel.app/`
 
 ---
 
